@@ -4,4 +4,5 @@ theWrench is ReSys.io developed and maintained open source low code tool for cre
 
 theWrench Composer is main tool to create, test and deploy set of micro services within given application.
 
-This wiki provides main documentation of how to use theWrench composer to create set of micro services
+At the moment moving this documentation for the older online documentation is ongoing so use https://docs.thewrench.io/#/ for time being
+
